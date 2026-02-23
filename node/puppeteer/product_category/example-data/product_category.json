@@ -1,0 +1,485 @@
+{
+  "appliedFilters": [],
+  "bannerImage": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202440/3443/091/372.jpg",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.potterybarn.com/"
+    },
+    {
+      "name": "Windows",
+      "url": "https://www.potterybarn.com/shop/window-treatments/"
+    }
+  ],
+  "categoryId": "window-treatments",
+  "categoryName": "Window Treatments",
+  "categoryUrl": "https://www.potterybarn.com/shop/window-treatments/",
+  "description": "If you're just moving into a new home, or want to refresh the look of your current window treatments, check out what's available in the Pottery Barn collection. Here you will find a vast array of affordable choices for stylish curtains and drapes and light-filtering shades.",
+  "pagination": null,
+  "products": [
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0009/img238m.jpg",
+      "images": [
+        "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0009/img238m.jpg"
+      ],
+      "name": "All Curtains",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/curtains-drapes/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0082/img56m.jpg",
+      "images": [
+        "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0082/img56m.jpg"
+      ],
+      "name": "Blackout Curtains",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/blackout-curtains-and-drapes/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0079/img132m.jpg",
+      "images": [
+        "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0079/img132m.jpg"
+      ],
+      "name": "Sheer Curtains",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/sheer+curtains-drapes/type-m-type-ff000c-1/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0009/img79m.jpg",
+      "images": [
+        "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0009/img79m.jpg"
+      ],
+      "name": "Outdoor Curtains",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/outdoor-curtains-drapes/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202540/0629/img6m.jpg",
+      "images": [
+        "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202540/0629/img6m.jpg"
+      ],
+      "name": "Custom Sized Curtains",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/custom-curtains-shades/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0079/img31m.jpg",
+      "images": [
+        "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0079/img31m.jpg"
+      ],
+      "name": "All Window Shades",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/shades/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Custom Sized Shades",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/custom-shades/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "All Window Hardware",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/all-window-hardware/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "White",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/white-curtain-shop/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Neutral",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/neutrals-window-shop/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Blue",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/blue-windows-shop/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Gray",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/gray-window-shop/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Green",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/green-windows-shop/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Print & Pattern",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/patterned-windows/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "All Windows by Color",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/windows-by-color/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "All In-Stock Window Treatments",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/all-windows-in-stock/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "New Arrivals",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/new/windows-whats-new/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Bestselling Window Treatments",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/windows-bestsellers/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "The Print & Pattern Shop",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/window-treatments/patterned-windows/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Collaborations",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/shop/collaborations/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "The Curtains & Shades Buying Guide",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/pages/window-guide/curtains/"
+    },
+    {
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Pottery Barn",
+      "currency": "USD",
+      "description": "",
+      "image": "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg==",
+      "images": [
+        "https://www.potterybarn.com/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMCAQAAAAEyYm1AAAAvklEQVR42u3QMQEAAAgDINc/rBG0gLcXRCA9xSFixIgRI0aMGDFixIgRgxgxYsSIESNGjBgxYhAjRowYMWLEiBEjRgxixIgRI0aMGDFixIhBjBgxYsSIESNGjBgxYiSIESNGjBgxYsSIESMGMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEiBEjRowYMWLEIEaMGDFixIgRI0aMGMSIESNGjBgxYsSIEYMYMWLEfFgX+g7EW9v8SgAAAABJRU5ErkJggg=="
+      ],
+      "name": "Free Curtain Swatches",
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "url": "https://www.potterybarn.com/products/swatches/curtains/"
+    }
+  ],
+  "subcategories": [
+    {
+      "name": "All Curtains",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/curtains-drapes/"
+    },
+    {
+      "name": "Blackout Curtains",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/blackout-curtains-and-drapes/"
+    },
+    {
+      "name": "Sheer Curtains",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/sheer+curtains-drapes/type-m-type-ff000c-1/"
+    },
+    {
+      "name": "Outdoor Curtains",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/outdoor-curtains-drapes/"
+    },
+    {
+      "name": "Custom Sized Curtains",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/custom-curtains-shades/"
+    },
+    {
+      "name": "All Window Shades",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/shades/"
+    },
+    {
+      "name": "Custom Sized Shades",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/custom-shades/"
+    },
+    {
+      "name": "All Window Hardware",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/all-window-hardware/"
+    },
+    {
+      "name": "White",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/white-curtain-shop/"
+    },
+    {
+      "name": "Neutral",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/neutrals-window-shop/"
+    },
+    {
+      "name": "Blue",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/blue-windows-shop/"
+    },
+    {
+      "name": "Gray",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/gray-window-shop/"
+    },
+    {
+      "name": "Green",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/green-windows-shop/"
+    },
+    {
+      "name": "Print & Pattern",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/patterned-windows/"
+    },
+    {
+      "name": "All Windows by Color",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/windows-by-color/"
+    },
+    {
+      "name": "All In-Stock Window Treatments",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/all-windows-in-stock/"
+    },
+    {
+      "name": "New Arrivals",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/new/windows-whats-new/"
+    },
+    {
+      "name": "Bestselling Window Treatments",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/windows-bestsellers/"
+    },
+    {
+      "name": "The Print & Pattern Shop",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/window-treatments/patterned-windows/"
+    },
+    {
+      "name": "Collaborations",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/shop/collaborations/"
+    },
+    {
+      "name": "The Curtains & Shades Buying Guide",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/pages/window-guide/curtains/"
+    },
+    {
+      "name": "Free Curtain Swatches",
+      "productCount": null,
+      "url": "https://www.potterybarn.com/products/swatches/curtains/"
+    }
+  ]
+}

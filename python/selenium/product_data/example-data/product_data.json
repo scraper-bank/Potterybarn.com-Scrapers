@@ -1,0 +1,285 @@
+{
+  "aggregateRating": null,
+  "availability": "in_stock",
+  "brand": "",
+  "category": null,
+  "currency": "USD",
+  "description": "",
+  "features": [],
+  "images": [
+    {
+      "alt_text": "Lawrence Metal Ribbed Picture Light (15&quot;-24&quot;)",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1613/etched-garden-triptych-framed-print-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1547/etched-garden-triptych-framed-print-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202606/0078/etched-garden-triptych-framed-print-2-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1613/etched-garden-triptych-framed-print-2-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202602/0008/etched-garden-triptych-framed-print-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202606/0078/etched-garden-triptych-framed-print-1-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1546/etched-garden-triptych-framed-print-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1547/etched-garden-triptych-framed-print-2-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1547/etched-garden-triptych-framed-print-3-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202606/0078/etched-garden-triptych-framed-print-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202546/0406/garcelle-hand-knotted-wool-rug-1-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202602/0010/etched-garden-triptych-framed-print-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202552/1613/etched-garden-triptych-framed-print-1-o.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/AE_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/MX_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/AU_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/CA_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/SA_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/MX_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/pip-mfe/pb/allstate/PB_Mattress_Allstate.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/KW_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/pip-mfe/empty-block_2.0.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/AU_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/CA_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/pip-mfe/pb/allstate/PB_Lighting_Allstate.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/KR_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/pip-mfe/pb/allstate/PB_Rugs_Allstate.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/KR_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/AE_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/phygital-mfe/SavePins2x.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/IN_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/KW_small_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/SA_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.potterybarn.com/netstorage/images/global-mfe/img/country_flags/IN_big_flag.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202544/3277/001/003.jpg "
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202544/3277/001/001.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202313/0276/001/004.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202511/0839/001/001.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202511/1494/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/i/202218/0012/images/common/curalate/empty-block_2.0.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202544/3277/001/006.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/008.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/007.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/009.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202251/0607/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202313/1395/001/002.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202543/2634/001/002.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://qark-images.pbimgs.com/pbimgs/qark/images/dp/ecm/202543/4364/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202545/0753/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202529/1656/001/001.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202545/2716/001/001.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/001.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202423/1199/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/003.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202318/1366/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202411/0278/001/006.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202544/3277/001/002.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202544/3277/001/005.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/006.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202543/2634/001/001.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://qark-images.pbimgs.com/pbimgs/qark/images/i/202138/0011/images/common/curalate/d_ugc-filled-header_2.0.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.wsimgs.com/wsimgs/ab/images/i/202121/0004/images/common/curalate/curalate-add-your-photos.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/004.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/ab/images/dp/ecm/202412/0545/001/005.jpg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/dp/ecm/202544/3277/001/004.jpg"
+    }
+  ],
+  "name": "",
+  "preDiscountPrice": null,
+  "price": null,
+  "productId": "",
+  "reviews": [],
+  "seller": {
+    "name": "",
+    "rating": null,
+    "url": ""
+  },
+  "serialNumbers": [],
+  "specifications": [],
+  "url": "https://www.potterybarn.com/products/etched-garden-triptych-framed-print/",
+  "videos": []
+}

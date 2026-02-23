@@ -1,0 +1,29 @@
+{
+  "aggregateRating": null,
+  "availability": "in_stock",
+  "brand": "",
+  "category": null,
+  "currency": "USD",
+  "description": "",
+  "features": [],
+  "images": [
+    {
+      "altText": "",
+      "url": "https://assets.pbimgs.com/pbimgs/rk/images/i/202226/0016/images/common/logos/brand_logo.jpg"
+    }
+  ],
+  "name": "",
+  "preDiscountPrice": null,
+  "price": null,
+  "productId": "",
+  "reviews": [],
+  "seller": {
+    "name": "Pottery Barn",
+    "rating": null,
+    "url": "https://www.potterybarn.com"
+  },
+  "serialNumbers": [],
+  "specifications": [],
+  "url": "https://www.potterybarn.com/products/etched-garden-triptych-framed-print/",
+  "videos": []
+}
